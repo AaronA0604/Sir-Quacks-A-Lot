@@ -6,8 +6,14 @@ This device works in a few simple steps. First it has an mic that 1. detects if 
 ## Schematic
 <img width="955" height="676" alt="Screenshot 2026-10-25 at 5 13 49 PM" src="https://github.com/user-attachments/assets/e44396e5-3024-4782-9cfd-b81c8cf67e5a" />
 
+In the top left corner there is the footprint of the microcontroller. KiCad doesn't have the exact symbol I use, so I just used the footprint for the schematic. Next to the microcontroller is the mic. It connects to the microcontroller and feeds it all the audio that it receives. The box on the far right is the amplifier breakout module. It gets instructions from the microcontroller telling it what to tell the actually amplifier to output. Then it turns data into voltage, and sends it to the amplifier next to it, which outputs the sound the user hears. At the bottom of the schematic is a micro sd card holder, which contains the micro sd card that acts as the memory for this device. It stores the recording of the user speaking so the program can run using that recording.
+
 ## PCB
 <img width="734" height="701" alt="Screenshot 2026-10-25 at 5 14 18 PM" src="https://github.com/user-attachments/assets/ed57453d-4464-4415-bad3-ba378495c524" />
+
+I shaped this PCB like a duck, since it keeps with the theme of rubber duck debugging. You arrange the components to wire it however it's easiest for you, but there is one important thing you must do: the two rows of pins that are the footprint of the microcontroller must be 22.86 mm apart, measuring from each of their centers.
+
+<img width="348" height="599" alt="Screenshot 2026-12-04 at 7 44 22 PM" src="https://github.com/user-attachments/assets/8b3fb703-b58e-4326-a85a-900c9e2b9c37" />
 
 ## Bill of Materials (BOM)
 
