@@ -6,7 +6,7 @@ This device works in a few simple steps. First it has an mic that 1. detects if 
 ## Schematic
 <img width="955" height="676" alt="Screenshot 2026-10-25 at 5 13 49 PM" src="https://github.com/user-attachments/assets/e44396e5-3024-4782-9cfd-b81c8cf67e5a" />
 
-# PCB
+## PCB
 <img width="734" height="701" alt="Screenshot 2026-10-25 at 5 14 18 PM" src="https://github.com/user-attachments/assets/ed57453d-4464-4415-bad3-ba378495c524" />
 
 ## Bill of Materials (BOM)
@@ -21,11 +21,11 @@ This device works in a few simple steps. First it has an mic that 1. detects if 
 | INMP441 I2S microphone module | 1 | JESSINIE | $6.95 | $6.95 | [Amazon](https://www.amazon.com/JESSINIE-INMP441-Omnidirectional-Microphone-Module/dp/B0F9451N2L/) |
 | Estimated total shipping | 1 | — | $0.00 | $0.00 | — |
 
-## Total Cost
+### Total Cost
 
 **$57.79** (excluding any additional taxes or fees)
 
-# Firmware
+## Firmware
 The main firmware file is named Quacks_Code.ino, and it contains almost everything you need for the program to run. The certs.h file contains the certificates needed for the HTTP requests, so you will need to download that file as well.
 
 I left out a file named secrets.h, which contains my wifi name and password, and the two API keys I used. You will need to make an identically named file that looks like this:
